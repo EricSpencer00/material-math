@@ -1,5 +1,13 @@
 # material math
 
+Procedural textures usually ship as image files, so every new look costs a download. material-math generates stone, metal and torus textures as SVG from a kind and a seed, in the browser, so one line of code produces the same texture every time.
+
+- **Six materials.** `basalt`, `terracotta`, `limestone`, `copper`, `sandstone` and a `torus`.
+- **Same seed, same SVG.** A kind and seed reproduce the same output, in the browser or on disk.
+- **Lock colours.** Fix the material and the shadow, midtone and highlight colours; randomize the rest.
+- **Embed anywhere.** An image-only iframe, or prebuilt SVG files in `assets/`.
+- **No image files.** Everything is generated locally, including in embedded views.
+
 [Open the generator](https://ericspencer.us/material-math/)
 
 - Generator: `/?kind=basalt&seed=42`
